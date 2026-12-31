@@ -17,7 +17,7 @@ Danh sách này viết cho người vừa được chẩn đoán tăng huyết �
 7. Người gút đã có hạt tophi, trên phim thấy xương bị ăn mòn khuyết, hoặc mỗi năm phát tác từ 2 lần trở lên thì uống thuốc hạ axit uric lâu dài. Axit uric máu phải hạ xuống dưới 360 µmol/L. Người ít phát tác thì bàn với bác sĩ xem có uống hay không. Xem mục 9 chương 16 (chẩn đoán gút thì uống thuốc hạ axit uric lâu dài).
 8. Người Hán trước khi dùng allopurinol thì hỏi bác sĩ có cần xét nghiệm kiểu gen HLA-B\*5801 trước không. Xem mục 9 chương 16 (chẩn đoán gút thì uống thuốc hạ axit uric lâu dài).
 9. Khám sức khỏe chỉ thấy axit uric cao, chưa từng đau lần nào thì không tính là gút, đừng vội uống thuốc hạ axit uric. Xem mục 19 chương 6 (khám sức khỏe ra axit uric cao nhưng chưa từng đau).
-10. Người hút thuốc thì định một ngày cai thuốc, đến ngày đó bỏ dứt một lần. Xem mục 4 chương 2 (định một ngày cai thuốc).
+10. Người hút thuốc thì định một ngày cai thuốc. Có thể bỏ dứt một lần, cũng có thể giảm lượng trước rồi bỏ hẳn. Xem mục 4 chương 2 (định một ngày cai thuốc).
 11. Cai thuốc đừng chỉ chịu đựng, đến phòng khám cai thuốc lá hoặc khoa hô hấp lấy thuốc. Xem mục 3 chương 2 (cai thuốc đừng chỉ chịu đựng, đi lấy thuốc trước).
 
 ## Ba tháng đầu

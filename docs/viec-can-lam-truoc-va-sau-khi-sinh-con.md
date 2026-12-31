@@ -10,7 +10,7 @@ Sách chia nội dung theo chủ đề, nên chuyện mang thai, sinh nở và n
 
 ## Một, lúc chuẩn bị có thai
 
-1. Mỗi ngày uống một viên axit folic 0,4 mg, bắt đầu trước 3 tháng. Xem mục 1 chương 27 (axit folic).
+1. Mỗi ngày uống một viên axit folic 0,4 mg, bắt đầu trước 3 tháng. Từng sinh con bị khuyết tật ống thần kinh, hoặc đang uống thuốc chống động kinh thì gặp bác sĩ định liều trước. Xem mục 1 chương 27 (axit folic).
 2. Gọi một cuộc tới số bảo hiểm xã hội hoặc bảo hiểm y tế, hỏi rõ số tháng đóng bảo hiểm sinh sản liên tục đã đủ chưa. Xem mục 11 chương 27 (bảo hiểm sinh sản).
 3. Nói trước với người nhà sống cùng: từ nay đừng ai hút thuốc trong nhà. Xem mục 2 chương 2 (đừng hút thuốc trong nhà và trong xe).
 4. Trong nhà có người sống dựa vào thu nhập của bạn thì mua bảo hiểm nhân thọ có kỳ hạn cho người kiếm tiền trước. Xem mục 40 chương 5 (bảo hiểm nhân thọ có kỳ hạn).
@@ -18,7 +18,7 @@ Sách chia nội dung theo chủ đề, nên chuyện mang thai, sinh nở và n
 ## Hai, sau khi có thai, trước khi sinh
 
 1. Trước tuần thai thứ 13, đến trung tâm y tế cộng đồng phường/xã làm 《Sổ theo dõi sức khỏe mẹ và bé》; khám thai miễn phí lấy từ sổ này. Xem mục 2 chương 27 (sổ theo dõi sức khỏe mẹ và bé).
-2. Ngay lần khám thai đầu tiên, xét nghiệm HIV, giang mai, viêm gan B; xét nghiệm không phải tự trả tiền. Xem mục 3 chương 27 (ba xét nghiệm HIV, giang mai, viêm gan B).
+2. Ngay lần khám thai đầu tiên, xét nghiệm HIV, giang mai, viêm gan B. Xét nghiệm sàng lọc HIV không phải tự trả tiền, giang mai và viêm gan B có thu phí không thì hỏi bệnh viện khám thai. Xem mục 3 chương 27 (ba xét nghiệm HIV, giang mai, viêm gan B).
 3. Suốt thai kỳ không hút thuốc, và một giọt rượu cũng không uống. Xem mục 4 chương 27 (một điếu thuốc, một ngụm rượu cũng không).
 4. Khi khám thai, nói rõ tiền sử bệnh. Ai có yếu tố nguy cơ tiền sản giật thì để bác sĩ quyết định có nên uống aspirin liều thấp từ sau tuần thai thứ 12 không. Xem mục 5 chương 27 (aspirin liều thấp).
 5. Từ tuần thai thứ 24 trở đi, làm một lần sàng lọc đái tháo đường thai kỳ. Xem mục 6 chương 27 (sàng lọc đái tháo đường thai kỳ).
@@ -29,7 +29,7 @@ Sách chia nội dung theo chủ đề, nên chuyện mang thai, sinh nở và n
 10. Sinh ngoài nơi tham gia bảo hiểm thì hỏi trước xem có phải làm đăng ký sinh nở ngoài nơi tham gia không. Xem mục 11 chương 27 (bảo hiểm sinh sản).
 11. Nghỉ thai sản ít nhất 98 ngày, có thể nghỉ trước khi sinh 15 ngày. Xem mục 2 chương 18 (nghỉ thai sản).
 12. Nếu cơ quan vì bạn có thai mà giảm lương hay đổi vị trí, giữ lại thông báo bằng văn bản và lịch sử trò chuyện. Xem mục 3 chương 18 (không được giảm lương vì có thai, sinh con, cho con bú).
-13. Giường cũi, xe đẩy thì mượn trước, không mượn được thì mua đồ cũ. Ghế an toàn và đệm thì đừng mua đồ cũ. Xem mục 11 chương 20 (mượn, mua đồ cũ, mua đồ mới).
+13. Xe đẩy, chăn ủ, đồ chơi thì mượn trước, không mượn được thì mua đồ cũ. Đệm thì mua mới. Ghế an toàn cũ phải xác nhận chưa từng bị tai nạn xe nặng, không bị thu hồi, đủ linh kiện, không xác nhận được thì đừng dùng. Giường cũi cũ loại một bên thành hạ lên hạ xuống được thì đừng dùng. Xem mục 11 chương 20 (mượn, mua đồ cũ, mua đồ mới).
 14. Tã thì mua gói nhỏ dùng thử một tuần, hợp rồi mới tích trữ. Xem mục 10 chương 20 (tã).
 15. Nghĩ trước tên cho con, xác nhận hệ thống hộ khẩu gõ ra được những chữ đó. Xem mục 12 chương 27 (giấy chứng sinh).
 
@@ -37,7 +37,7 @@ Sách chia nội dung theo chủ đề, nên chuyện mang thai, sinh nở và n
 
 1. Vỡ ối thì nằm ngay tại chỗ, kê cao mông, gọi 120, đừng đi lại. Xem mục 8 chương 27 (vỡ ối).
 2. Trong giờ đầu sau khi con chào đời, bắt đầu cho bú. Xem mục 4 chương 20 (chỉ cho bú mẹ).
-3. Trong vòng 24 giờ sau sinh, tiêm mũi vắc-xin viêm gan B đầu tiên. Nếu mẹ dương tính với kháng nguyên bề mặt viêm gan B thì con tiêm thêm globulin miễn dịch viêm gan B cùng lúc. Xem mục 2 chương 20 (mũi vắc-xin viêm gan B đầu tiên).
+3. Trong vòng 24 giờ sau sinh, tiêm mũi vắc-xin viêm gan B đầu tiên. Nếu mẹ dương tính với kháng nguyên bề mặt viêm gan B thì mũi này phải tiêm trong vòng 12 giờ, đồng thời tiêm globulin miễn dịch viêm gan B. Xem mục 2 chương 20 (mũi vắc-xin viêm gan B đầu tiên).
 4. Mũi vitamin K phải tiêm. Sinh ở nhà hoặc sinh ở cơ sở không chính quy thì chủ động hỏi một câu. Xem mục 7 chương 20 (mũi vitamin K).
 5. Đừng từ chối lấy máu gót chân sàng lọc và sàng lọc thính lực. Trước khi ký giấy đồng ý có hiểu biết, xem rõ mục nào là tự trả thêm. Xem mục 13 chương 27 (lấy máu gót chân sàng lọc và sàng lọc thính lực).
 
@@ -59,7 +59,7 @@ Sách chia nội dung theo chủ đề, nên chuyện mang thai, sinh nở và n
 
 ## Sáu, từ sau đầy tháng đến một tuổi
 
-1. 42 ngày sau sinh đi khám lại, trong đó có một lần sàng lọc trầm cảm sau sinh. Xem mục 16 chương 27 (42 ngày sau sinh).
+1. 42 ngày sau sinh đi khám lại. Có được sàng lọc trầm cảm sau sinh cùng lúc không thì xem địa phương có làm không. Xem mục 16 chương 27 (42 ngày sau sinh).
 2. Theo tháng tuổi đến phòng tiêm chủng tiêm vắc-xin trong chương trình tiêm chủng quốc gia, vắc-xin bạch hầu – ho gà – uốn ván bắt đầu từ 2 tháng tuổi. Xem mục 3 chương 20 (chương trình tiêm chủng quốc gia).
 3. 6 tháng đầu chỉ cho bú mẹ. Đủ 6 tháng thì thêm ăn dặm, mỗi ngày phải có thức ăn động vật giàu sắt. Xem mục 4 chương 20 (từ 6 tháng bắt đầu ăn dặm).
 4. Chưa đủ 1 tuổi thì không cho ăn mật ong. Xem mục 6 chương 20 (mật ong).

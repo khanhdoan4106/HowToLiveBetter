@@ -1,10 +1,19 @@
 # How To Live Better (高性价比人生指南)
 
-Bản dịch tiếng Việt của cuốn sách hướng dẫn sống tính theo "đáng đồng tiền". Mỗi lời khuyên cho biết bạn bỏ ra gì (tiền, thời gian, sức lực, ý chí), đổi lại được gì (sống lâu hơn, đỡ tốn tiền, đỡ tốn thời gian, giữ được tự do), mức kiểm chứng A/B/C và nguồn gốc. Có 772 mục trong 34 chương.
+Bản dịch tiếng Việt của cuốn sách hướng dẫn sống tính theo "đáng đồng tiền". Mỗi lời khuyên cho biết bạn bỏ ra gì (tiền, thời gian, sức lực, ý chí), đổi lại được gì (sống lâu hơn, đỡ tốn tiền, đỡ tốn thời gian, giữ được tự do), mức kiểm chứng A/B/C và nguồn gốc. Có 786 mục trong 35 chương.
 
 ## 👉 [Đọc sách tại đây](https://khanhdoan4106.github.io/HowToLiveBetter/)
 
-Trang đọc có lọc theo tiền, thời gian, ý chí, mức kiểm chứng và hoàn cảnh của bạn, tìm kiếm không cần gõ dấu. Có thêm trang [tự kiểm tra](https://khanhdoan4106.github.io/HowToLiveBetter/selfcheck.html) và bảng [thuật ngữ](thuat-ngu.md).
+![Trang đầu với tranh bìa từng chương](og.png)
+
+- **Trang đầu** có tranh bìa của 35 chương, chia theo nhóm (sức khỏe, tiền và nhà ở, gia đình, pháp luật…). Bấm vào bìa để đọc riêng chương đó, cuối chương có lối sang chương trước và sau.
+- **Việc hôm nay**: mỗi ngày gợi ý một việc nhỏ hợp với hoàn cảnh của bạn, ghi rõ bỏ ra gì và đổi lại được gì, có đếm số ngày liên tiếp.
+- **Lọc và tìm**: lọc theo tiền, thời gian, ý chí, mức kiểm chứng và hoàn cảnh. Tìm không cần gõ dấu, mục khớp nhất đứng đầu.
+- **Số khẩn cấp** ở đầu trang mở ngay các số cần gọi ở Việt Nam.
+- **Từng mục** lưu lại, đánh dấu đã làm, nghe bằng giọng đọc trên máy và chia sẻ được. Mục dài thu gọn, bấm **Đọc đầy đủ** để mở hết.
+- Có thêm trang [tự kiểm tra](https://khanhdoan4106.github.io/HowToLiveBetter/selfcheck.html), bảng [thuật ngữ](thuat-ngu.md), nền tối, và đọc được khi mất mạng.
+
+Dấu đã lưu và đã làm chỉ nằm trên trình duyệt của bạn, sao lưu ra file được.
 
 > **Lưu ý:** luật lệ, số liệu, giá cả, số điện thoại và cơ quan nhà nước trong sách phần lớn là của Trung Quốc. Phần sức khỏe dựa trên nghiên cứu y khoa nên áp dụng được ở nhiều nơi. Phần pháp luật, bảo hiểm, thủ tục thì ở Việt Nam phải đối chiếu quy định tương ứng. Giá tính bằng tệ (nhân dân tệ). Mục **Nguồn** là link bản gốc.
 
@@ -51,6 +60,7 @@ Cả hai bản được dựng tự động mỗi khi `book/`, `docs/` hoặc `R
 32. [Studying Abroad: Status, Work, Insurance and Degree Recognition (Du học: thân phận, đi làm thêm, bảo hiểm và công nhận bằng khi về nước)](book/32-du-hoc.md)
 33. [Living After Disability (Sống thế nào sau khi bị khuyết tật)](book/33-song-the-nao-sau-khi-bi-khuyet-tat.md)
 34. [Home Medicine Cabinet: Don't Let It Go Wrong (Thuốc dự phòng trong nhà, đừng uống ra chuyện)](book/34-thuoc-du-phong-trong-nha-dung-uong-ra-chuyen.md)
+35. [Major Disasters: How Much Preparation Is Worth It (Thảm họa lớn: chuẩn bị đến đâu thì đáng)](book/35-tham-hoa-lon.md)
 
 ## Bài dài
 
@@ -71,6 +81,6 @@ Bản gốc còn `docs/引用对照.md` (bảng đối chiếu tham chiếu ché
 ## Nguồn gốc và giấy phép
 
 - Bản gốc tiếng Trung: [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter), tên sách 《高性价比人生指南》, tác giả eternity4719.
-- Bản gốc phát hành theo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Bản dịch này là tác phẩm phái sinh, **đã dịch và chỉnh sửa**, cũng phát hành theo CC BY 4.0 ([LICENSE](LICENSE)). Giao diện trang tra cứu (`index.html`) được chuyển thể từ mã nguồn của bản gốc, phát hành theo giấy phép MIT (xem [LICENSE-CODE](LICENSE-CODE)).
-- Dịch dựa trên bản gốc đến đầu tháng 11 năm 2026. Luật, mức trợ cấp và thời hạn thay đổi thường xuyên, bản gốc có thể đã cập nhật sau mốc này.
+- Bản gốc phát hành theo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Bản dịch này là tác phẩm phái sinh, **đã dịch và chỉnh sửa**, cũng phát hành theo CC BY 4.0 ([LICENSE](LICENSE)). Giao diện trang tra cứu (`index.html`) được chuyển thể từ mã nguồn của bản gốc (tranh bìa trong `bia.js` là vẽ mới cho bản dịch), phát hành theo giấy phép MIT (xem [LICENSE-CODE](LICENSE-CODE)).
+- Dịch dựa trên bản gốc đến ngày 30 tháng 12 năm 2026. Luật, mức trợ cấp và thời hạn thay đổi thường xuyên, bản gốc có thể đã cập nhật sau mốc này.
 - Dịch và chỉnh sửa: dkanh. Có thể còn câu dịch gượng, bạn thấy lỗi thì mở issue hoặc pull request. Các bài dài trong `docs/` của bản gốc đã dịch, xem mục [Bài dài](#bài-dài).

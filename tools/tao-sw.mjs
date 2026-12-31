@@ -29,7 +29,7 @@ const md = dir => readdirSync(join(ROOT, dir), { withFileTypes: true })
   .sort();
 
 const fixed = [
-  './', 'index.html', 'selfcheck.html', 'README.md', 'thuat-ngu.md', 'updates.json',
+  './', 'index.html', 'bia.js', 'selfcheck.html', 'README.md', 'thuat-ngu.md', 'updates.json',
   'manifest.webmanifest', 'og.png',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png',
 ];
@@ -40,7 +40,7 @@ const version = createHash('sha256').update(files.join('\n')).digest('hex').slic
 
 const text = `// File này do tools/tao-sw.mjs sinh ra, đừng sửa tay. Sửa template trong script rồi chạy lại.
 // Đọc offline cho trang tra cứu: lưu sẵn trang và nội dung sách khi cài, sau đó
-// - trang, .md, .json: lấy mạng trước, lưu lại bản mới; mất mạng thì dùng bản đã lưu;
+// - trang, .md, .json, .js: lấy mạng trước, lưu lại bản mới; mất mạng thì dùng bản đã lưu;
 // - ảnh, biểu tượng, manifest: dùng bản đã lưu trước, chưa có thì lấy mạng.
 // Chỉ xử lý request GET cùng nguồn; request ra ngoài (font, GitHub, link nguồn) đi thẳng mạng.
 const CACHE = 'hltb-${version}';
@@ -68,7 +68,7 @@ self.addEventListener('activate', event => {
   })());
 });
 
-const FRESH = /\\.(md|json|html)$/;
+const FRESH = /\\.(md|json|js|html)$/;
 
 self.addEventListener('fetch', event => {
   const req = event.request;
@@ -114,7 +114,8 @@ function stripSearch(req) {
 `;
 
 if (CHECK) {
-  const cur = existsSync(OUT) ? readFileSync(OUT, 'utf8') : '';
+  // Git trên Windows đổi xuống dòng thành CRLF, nội dung vẫn vậy
+  const cur = existsSync(OUT) ? readFileSync(OUT, 'utf8').replaceAll('\r\n', '\n') : '';
   if (cur !== text) { console.error('sw.js đã cũ (danh sách file đổi), chạy: node tools/tao-sw.mjs'); process.exit(1); }
   console.log(`sw.js khớp: ${files.length} file, phiên bản ${version}`);
 } else {

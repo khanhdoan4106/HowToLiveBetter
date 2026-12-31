@@ -44,7 +44,7 @@ Bản dịch tiếng Việt của bài gốc `docs/遇到陌生人出事该不�
 ## Khi quyết định dừng lại, cách đỡ tốn công nhất
 
 1. **Đừng dùng tay bế, đỡ người ta lên.** Chỗ này không có câu trả lời thứ hai. Lý do về y khoa: đỡ cứng có thể làm xuất huyết não nặng hơn, cũng có thể làm tổn thương cột sống nặng hơn. Về pháp lý thì không phải lo: thiệt hại gây ra trong quá trình cứu người đã được Điều 184 Bộ luật Dân sự miễn trừ.
-2. Đứng cách một khoảng gọi người ta một tiếng, xem còn thở bình thường không. Gọi không đáp, không thở bình thường thì ấn mạnh vào ngực, xem mục 1 chương 13. Còn thở bình thường thì ở nguyên chỗ đó gọi 120, báo rõ vị trí.
+2. Đứng cách một khoảng gọi người ta một tiếng, xem còn thở bình thường không. Gọi không đáp, không thở bình thường thì bảo người bên cạnh gọi 113, tìm AED, bạn lập tức ấn mạnh vào ngực người đó. Không có ai bên cạnh thì bật loa ngoài tự gọi, xem mục 1 chương 13. Còn thở bình thường thì ở nguyên chỗ đó gọi 113, báo rõ vị trí.
 3. Kéo một người đi đường cùng làm, đồng thời mở điện thoại quay. Có người làm chứng, lại có video, dùng được hơn là sau này tranh cãi với người ta.
 4. Đừng một mình bế người ta lên xe, cũng đừng tự bỏ tiền đưa người ta đi viện. Bước này tốn tiền nhất, sau này cũng khó kết thúc nhất.
 5. Bạn cứu người mà bị thương, hoặc bỏ tiền ra. Muốn lấy lại khoản tiền đó thì xem mục 39 chương 13 (cứu người bị thương, bỏ tiền vào thì làm sao).
