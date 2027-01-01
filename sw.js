@@ -1,12 +1,13 @@
 // File này do tools/tao-sw.mjs sinh ra, đừng sửa tay. Sửa template trong script rồi chạy lại.
 // Đọc offline cho trang tra cứu: lưu sẵn trang và nội dung sách khi cài, sau đó
-// - trang, .md, .json: lấy mạng trước, lưu lại bản mới; mất mạng thì dùng bản đã lưu;
+// - trang, .md, .json, .js: lấy mạng trước, lưu lại bản mới; mất mạng thì dùng bản đã lưu;
 // - ảnh, biểu tượng, manifest: dùng bản đã lưu trước, chưa có thì lấy mạng.
 // Chỉ xử lý request GET cùng nguồn; request ra ngoài (font, GitHub, link nguồn) đi thẳng mạng.
-const CACHE = 'hltb-05050aec87';
+const CACHE = 'hltb-2feecb1f96';
 const FILES = [
   "./",
   "index.html",
+  "bia.js",
   "selfcheck.html",
   "README.md",
   "thuat-ngu.md",
@@ -51,6 +52,7 @@ const FILES = [
   "book/32-du-hoc.md",
   "book/33-song-the-nao-sau-khi-bi-khuyet-tat.md",
   "book/34-thuoc-du-phong-trong-nha-dung-uong-ra-chuyen.md",
+  "book/35-tham-hoa-lon.md",
   "docs/bi-sa-thai-thi-lam-gi-truoc.md",
   "docs/danh-muc-do-du-phong-cho-ho-gia-dinh.md",
   "docs/dong-ho-sinh-hoc-va-ca-dem.md",
@@ -58,6 +60,7 @@ const FILES = [
   "docs/ket-hon-co-dang-khong.md",
   "docs/lam-nen-tang-can-giay-phep-gi.md",
   "docs/sau-khi-moi-chan-doan-benh-man-tinh.md",
+  "docs/so-dien-thoai-viet-nam.md",
   "docs/truoc-khi-doi-viec-doi-thanh-pho.md",
   "docs/viec-can-lam-truoc-va-sau-khi-sinh-con.md"
 ];
@@ -84,7 +87,7 @@ self.addEventListener('activate', event => {
   })());
 });
 
-const FRESH = /\.(md|json|html)$/;
+const FRESH = /\.(md|json|js|html)$/;
 
 self.addEventListener('fetch', event => {
   const req = event.request;

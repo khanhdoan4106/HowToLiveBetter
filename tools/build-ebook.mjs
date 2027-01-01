@@ -8,7 +8,7 @@
  *   dist/HowToLiveBetter-vi.epub
  *   dist/HowToLiveBetter-vi.pdf
  *
- * Thứ tự nội dung: trang bìa + ghi công → mục lục chương → book/01…34 → docs/*.md
+ * Thứ tự nội dung: trang bìa + ghi công → mục lục chương → book/01…35 → docs/*.md
  * (trừ docs/引用对照.md và docs/核实记录/).
  *
  * Cần: pandoc. Muốn ra PDF thì thêm xelatex và một font có dấu tiếng Việt.
@@ -115,7 +115,7 @@ const chapterFiles = fs.readdirSync(BOOK_DIR)
   .filter(f => f.endsWith('.md'))
   .sort((a, b) => parseInt(a, 10) - parseInt(b, 10));
 
-if (chapterFiles.length !== 34) throw new Error(`book/ có ${chapterFiles.length} file, mong đợi 34`);
+if (chapterFiles.length !== 35) throw new Error(`book/ có ${chapterFiles.length} file, mong đợi 35`);
 
 // Thứ tự bài dài: theo README trước, phần còn lại xếp theo tên file
 const docOrder = [...readme.matchAll(/\]\((docs\/[^)/]+\.md)\)/g)].map(m => path.basename(m[1]));
@@ -175,7 +175,7 @@ parts.push(`# Nguồn gốc và giấy phép
 - Nguyên tác: ${AUTHOR}. Bản gốc: <https://github.com/eternity4719/HowToLiveBetter>
 - Bản dịch tiếng Việt: dkanh. Trang bản dịch: <https://github.com/khanhdoan4106/HowToLiveBetter>
 - Giấy phép: CC BY 4.0. Bản gốc phát hành theo CC BY 4.0; bản dịch là tác phẩm phái sinh, cũng phát hành theo CC BY 4.0.
-- Nội dung: 772 mục trong 34 chương, cộng 9 bài dài.
+- Nội dung: 786 mục trong 35 chương, cộng 9 bài dài.
 - Dịch dựa trên bản gốc đến đầu tháng 11 năm 2026. Luật, mức trợ cấp và thời hạn thay đổi thường xuyên, bản gốc có thể đã cập nhật sau mốc này.
 - Lưu ý: luật lệ, số liệu, giá cả, số điện thoại và cơ quan nhà nước trong sách phần lớn là của Trung Quốc. Phần sức khỏe dựa trên nghiên cứu y khoa nên áp dụng được ở nhiều nơi. Phần pháp luật, bảo hiểm, thủ tục thì ở Việt Nam phải đối chiếu quy định tương ứng. Giá tính bằng tệ (nhân dân tệ).
 - Số khẩn cấp ở Việt Nam: gọi 113 khi cần cấp cứu hoặc báo công an, 114 khi có cháy, 112 khi cần cứu nạn cứu hộ. Từ 1/11/2026, cấp cứu y tế cũng gọi 113.
@@ -255,7 +255,7 @@ function pdfify(md) {
 }
 
 const items = chapterTexts.reduce((n, c) => n + (c.text.match(/^### /gm) || []).length, 0);
-if (items !== 772) throw new Error(`đếm được ${items} mục trong book/, mong đợi 772`);
+if (items !== 786) throw new Error(`đếm được ${items} mục trong book/, mong đợi 786`);
 
 fs.mkdirSync(BUILD, { recursive: true });
 const mdPath = path.join(BUILD, 'sach.md');

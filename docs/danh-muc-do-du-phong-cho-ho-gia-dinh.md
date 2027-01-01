@@ -6,7 +6,7 @@
 
 Bản dịch tiếng Việt của bài gốc `docs/家庭应急装备清单.md` trong 《高性价比人生指南》 của eternity4719, giấy phép CC BY 4.0.
 
-Tương ứng mục 26 chương 1 của sách (chuẩn bị đủ bình chữa cháy, chăn chữa cháy, mặt nạ thoát hiểm và túi sơ cứu). Danh sách này liệt kê những thứ nên có sẵn trong nhà; ngoài chăn chữa cháy, không nói cách dùng. Thoát khỏi đám cháy, hồi sức tim phổi, chảy máu nhiều, bỏng, ngộ độc khí CO phải làm gì tại chỗ đều viết ở chương 13. Đầu báo khói và đầu báo khí CO chọn và lắp thế nào, xem mục 3 chương 1. Ống mềm dẫn gas và bếp gas xem mục 4 chương 1.
+Tương ứng [mục 26 chương 1](../book/01-dung-chet-som.md) của sách (chuẩn bị đủ bình chữa cháy, chăn chữa cháy, mặt nạ thoát hiểm và túi sơ cứu). Danh sách này liệt kê những thứ nên có sẵn trong nhà; ngoài chăn chữa cháy, không nói cách dùng. Thoát khỏi đám cháy, hồi sức tim phổi, chảy máu nhiều, bỏng, ngộ độc khí CO phải làm gì tại chỗ đều viết ở chương 13. Đầu báo khói và đầu báo khí CO chọn và lắp thế nào, xem mục 3 chương 1. Ống mềm dẫn gas và bếp gas xem mục 4 chương 1.
 
 Chương này tính món lợi ít người chết, ít bị thương, chỉ tính thương tích do tai nạn gây ra, không tính bệnh tật. Riêng việc mua đồ dùng có ích đến đâu thì bằng chứng không vững, lý do viết ở mục cuối; trước khi đọc tiếp hãy xem đoạn đó.
 
@@ -92,7 +92,7 @@ Nguyên văn của Sở Quản lý Tình trạng Khẩn cấp thành phố Bắc
 - **AED dùng cho gia đình (máy khử rung tim tự động).** Một chiếc phải hơn vạn tệ. Mà không có bằng chứng ủng hộ việc gia đình tự mua một chiếc. Khi tim ngừng đập, việc phải làm là ấn ngực ngay, gọi người gọi 120, đồng thời đi lấy AED ở nơi công cộng gần nhất, xem mục 1 chương 13
 - **"Mặt nạ chữa cháy", "mặt nạ chống độc" không có dấu CCC.** Điều 24 Luật Phòng cháy chữa cháy quy định, sản phẩm phòng cháy thuộc phạm vi chứng nhận sản phẩm bắt buộc thì "sau khi được cơ quan chứng nhận có tư cách pháp định chứng nhận đạt theo yêu cầu bắt buộc của tiêu chuẩn quốc gia, tiêu chuẩn ngành mới được sản xuất, bán, sử dụng". Nghĩa là chưa qua chứng nhận thì không được bán cũng không được dùng. Ngoài ra, hộp lọc độc dùng trong công nghiệp chống chất độc trong phân xưởng, không phải cùng một thứ với khói trong đám cháy
 - **"Bộ quà ứng phó khẩn cấp" đóng sẵn.** Trong những bộ này phần lớn là đèn pin rẻ tiền và khẩu trang cho đủ số. Mua riêng bình chữa cháy, chăn chữa cháy, mặt nạ và túi sơ cứu thì tiết kiệm hơn, cũng dễ kiểm tra chứng nhận từng món
-- **Tích trữ thức ăn và nước quá 3 ngày.** Danh mục chính thức tính 3 ngày cho mỗi người. Phần tích thêm cuối cùng phần lớn là để quá hạn rồi vứt, xem mục 24 chương 5 (không tích trữ hàng vì khuyến mãi lớn)
+- **Tích trữ thức ăn và nước quá 3 ngày.** Danh mục chính thức tính 3 ngày cho mỗi người. Phần tích thêm cuối cùng phần lớn là để quá hạn rồi vứt, xem mục 24 chương 5 (không tích trữ hàng vì khuyến mãi lớn). Đồ tận thế như đèn pin đắt tiền, ba lô chiến thuật, xem mục 36 chương 6 (bỏ nhiều tiền tích trữ đồ tận thế)
 
 Nguồn: 全国人大常委会 (2021). 中华人民共和国消防法（2021 修正，第二十四条）. <https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202307/t20230726_3207767.html>
 
@@ -102,7 +102,7 @@ Bằng chứng của chương này yếu hơn các mục khác của chương 1.
 
 Có một tổng quan hệ thống Cochrane, gộp 98 nghiên cứu, dữ liệu của 2.605.044 người lại tính chung. Nó đánh giá việc giáo dục an toàn cho hộ gia đình và phát đồ an toàn có ích hay không. Kết quả là cách làm này có thể làm tỷ lệ bị thương thấp đi, IRR 0,89 (95% CI 0,78 đến 1,01), thấp hơn khoảng một phần mười. Nhưng giới hạn trên của khoảng tin cậy này vắt qua 1 (1 là không khác biệt), nên cũng có thể hoàn toàn không khác biệt. Trong đó cách đến tận nhà làm thì hiệu quả hơn một chút, IRR 0,75 (95% CI 0,62 đến 0,91), thấp hơn khoảng hai phần tư. Cách chỉ dạy mà không phát đồ thì IRR 0,78 (95% CI 0,66 đến 0,92), thấp hơn khoảng hai phần mười. Thứ có tác dụng giống như việc đến tận nhà dạy và cải tạo tại nhà hơn là động tác phát đồ. Tổng quan này còn một kết luận: không có bằng chứng cho thấy cách làm này giảm bỏng và ngộ độc.
 
-Trong cùng tổng quan đó, cách làm này đúng là làm thói quen an toàn của người ta tốt lên. Số gia đình lắp đầu báo khói dùng được nhiều hơn, OR 1,81 (95% CI 1,30 đến 2,52), tỷ lệ cao hơn khoảng tám phần mười. Số người nghĩ trước kế hoạch thoát hiểm nhiều hơn, OR 2,01 (1,45 đến 2,77), cao hơn khoảng một lần. Số người cất thuốc đúng chỗ nhiều hơn, OR 1,53 (1,27 đến 1,84), cao hơn khoảng năm phần mười. Số nhà lắp cửa chắn ở đầu cầu thang nhiều hơn, OR 1,61 (1,19 đến 2,17), cao hơn khoảng sáu phần mười.
+Trong cùng tổng quan đó, cách làm này làm nhiều gia đình có thiết bị hoặc thói quen an toàn hơn. Lắp đầu báo khói dùng được, tỷ số chênh OR 1,81 (95% CI 1,30 đến 2,52). Nghĩ trước kế hoạch thoát hiểm, OR 2,01 (1,45 đến 2,77). Cất thuốc đúng chỗ, OR 1,53 (1,27 đến 1,84). Lắp cửa chắn ở đầu cầu thang, OR 1,61 (1,19 đến 2,17). Các OR này so tỷ số "làm được / không làm được" của hai nhóm, không phải tỷ số giữa hai tỷ lệ gia đình làm được, không đổi thẳng thành tỷ lệ cao hơn mấy phần mười được.
 
 Nguồn: Kendrick D 等 (2012). Home safety education and provision of safety equipment for injury prevention. Cochrane Database of Systematic Reviews. <https://doi.org/10.1002/14651858.CD005014.pub3>
 

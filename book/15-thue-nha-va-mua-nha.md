@@ -34,7 +34,7 @@ Cách tính: tiền. Chỗ dễ mất tiền nhất khi thuê nhà là tiền đ
 ### 4. Thuê căn hộ dịch vụ dài hạn thì tra tài khoản giám sát vốn của nó trước, đừng tham rẻ trả một lần cả năm
 <!-- 成本标签: 钱=0 时间=中 毅力=些 收益=大 口径=金钱 -->
 - Chi phí: Không tốn tiền. Tra một lần mười mấy phút.
-- Nói dễ hiểu: Trả một lần cả năm, đổi lại được chiết khấu chỉ có thế. Công ty một khi bỏ trốn, tiền cọc và tiền nhà mười mấy tháng còn lại của bạn có thể mất cùng. Buộc thêm khoản vay tiền nhà còn tệ hơn: công ty bỏ trốn, khoản vay vẫn là bạn trả hàng tháng cho hết. Trước khi ký, tra xem nó có công bố tài khoản giám sát vốn không.
+- Nói dễ hiểu: Trả một lần cả năm, đổi lại được chiết khấu chỉ có thế. Công ty một khi bỏ trốn, tiền cọc và tiền nhà trả trước chưa đến hạn của bạn có thể mất cùng. Buộc thêm khoản vay tiền nhà còn tệ hơn: công ty bỏ trốn, khoản vay vẫn là bạn trả hàng tháng cho hết. Trước khi ký, tra xem nó có công bố tài khoản giám sát vốn không.
 - Lợi ích: Quy định hành chính yêu cầu doanh nghiệp cho thuê nhà ở kinh doanh theo kiểu cho thuê lại "lập tài khoản giám sát vốn cho thuê nhà ở và công bố ra xã hội". Kinh doanh cho thuê lại là doanh nghiệp thuê nguyên cả căn từ chủ nhà, rồi cho bạn thuê lại. Chút chiết khấu của việc trả một lần cả năm, không bù được rủi ro công ty bỏ trốn thì tiền cọc và tiền nhà còn lại mất cùng. Đồng thời ký khoản vay tiền nhà, rủi ro còn lớn hơn (toàn quốc).
 - Mức kiểm chứng: A
 - Nguồn: 国务院 (2025). 住房租赁条例（国令第 812 号，2025 年 9 月 15 日施行）（第十九条）. <https://www.gov.cn/zhengce/zhengceku/202507/content_7032956.htm>
