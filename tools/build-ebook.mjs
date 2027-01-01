@@ -214,8 +214,20 @@ const CJK_PUNCT = {
   '：': ': ', '，': ', ', '。': '. ', '、': ', ', '；': '; ', '！': '! ', '？': '? ',
   '（': ' (', '）': ') ', '「': '“', '」': '”', '『': '“', '』': '”', '《': '', '》': '',
   '〔': '[', '〕': '] ', '【': '[', '】': ']', '～': '~', '—': '—',
+  '／': '/', '－': '-', '％': '%',
 };
+const ROMAN = { 'Ⅱ': 'II', 'Ⅲ': 'III' };
 const CIRCLED = { '①': '(1)', '②': '(2)', '③': '(3)', '④': '(4)', '⑤': '(5)', '⑥': '(6)', '⑦': '(7)', '⑧': '(8)', '⑨': '(9)', '⑩': '(10)' };
+
+// Noto Serif không có các ký hiệu này, để nguyên thì PDF in ra ô trống (BMI ≥25 mất dấu ≥).
+// Cho riêng chúng dùng font toán của LaTeX.
+const PDF_HEADER = String.raw`\usepackage{newunicodechar}
+\newunicodechar{−}{\ensuremath{-}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+`;
 
 function stripHan(t) {
   // số hiệu văn bản kiểu 法释〔2015〕17号 → "số 17/2015"
@@ -224,7 +236,8 @@ function stripHan(t) {
   t = t.replace(/\s*[（(]([^()（）\n]*)[）)]/gu, (m, inner) =>
     HAN.test(inner) && !/[A-Za-zÀ-ỹ0-9]/u.test(inner.replace(HAN_G, '')) ? '' : m);
   t = t.replace(/[①-⑩]/g, c => CIRCLED[c]);
-  t = t.replace(/[：，。、；！？（）「」『』《》〔〕【】～]/g, c => CJK_PUNCT[c]);
+  t = t.replace(/[：，。、；！？（）「」『』《》〔〕【】～／－％]/g, c => CJK_PUNCT[c]);
+  t = t.replace(/[ⅡⅢ]/g, c => ROMAN[c]);
   t = t.replace(HAN_G, '');
   return t.replace(/ {2,}/g, ' ').replace(/ ([,.;:!?)])/g, '$1').replace(/\( /g, '(');
 }
@@ -264,6 +277,8 @@ fs.writeFileSync(mdPath, manuscript, 'utf8');
 const pdfDoc = pdfify(manuscript);
 const pdfMdPath = path.join(BUILD, 'sach-pdf.md');
 fs.writeFileSync(pdfMdPath, pdfDoc.text, 'utf8');
+const headerPath = path.join(BUILD, 'pdf-header.tex');
+fs.writeFileSync(headerPath, PDF_HEADER, 'utf8');
 const leftoverHan = (pdfDoc.text.match(HAN_G) || []).length;
 if (leftoverHan) throw new Error(`PDF còn ${leftoverHan} chữ Hán sau khi lọc`);
 console.log(`Bản PDF: bỏ chữ Hán, ${pdfDoc.droppedSources} nguồn tiếng Trung được thay bằng ghi chú.`);
@@ -300,6 +315,7 @@ if (process.env.BOOK_SKIP_PDF === '1') {
     pdfMdPath,
     '-o', PDF_OUT,
     '--pdf-engine=xelatex',
+    '-H', headerPath,
     '--toc', '--toc-depth=2',
     '-V', 'documentclass=report',
     '-V', 'papersize=a4',
