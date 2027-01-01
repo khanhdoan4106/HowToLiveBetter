@@ -23,7 +23,8 @@ permissions:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # Ghim 24.04: trên Ubuntu 26.04, LaTeX thiếu gói babel tiếng Việt nên không dựng được PDF
+    runs-on: ubuntu-24.04
     # Máy chủ gói của Ubuntu đôi khi treo giữa chừng; đừng để job chờ cả tiếng
     timeout-minutes: 40
     steps:
