@@ -4,7 +4,7 @@ Bản dịch tiếng Việt của cuốn sách hướng dẫn sống tính theo 
 
 ## 👉 [Đọc sách tại đây](https://khanhdoan4106.github.io/HowToLiveBetter/)
 
-![Trang đầu với tranh bìa từng chương](og.png)
+[![Trang đầu với tranh bìa từng chương](og.png)](https://khanhdoan4106.github.io/HowToLiveBetter/)
 
 - **Trang đầu** có tranh bìa của 35 chương, chia theo nhóm (sức khỏe, tiền và nhà ở, gia đình, pháp luật…). Bấm vào bìa để đọc riêng chương đó, cuối chương có lối sang chương trước và sau.
 - **Việc hôm nay**: mỗi ngày gợi ý một việc nhỏ hợp với hoàn cảnh của bạn, ghi rõ bỏ ra gì và đổi lại được gì, có đếm số ngày liên tiếp.
